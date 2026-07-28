@@ -6,12 +6,7 @@ Opsi Bahasa: [English](README.md)
 ## Ringkasan Proyek
 ### Skenario
 
-Anda adalah seorang Data Analyst di tim Customer Retention & Growth Analytics di Olist, platform marketplace e-commerce terbesar di Brasil. 
-Head of CRM and Customer Growth mengidentifikasi bahwa meskipun akuisisi pengguna baru tetap stabil, peningkatan Customer Acquisition Cost (CAC) 
-membuat ketergantungan hanya pada akuisisi pengguna baru menjadi tidak berkelanjutan. Untuk mendorong pendapatan jangka panjang yang berkelanjutan, 
-tim Anda ditugaskan untuk menganalisis perilaku pembelian historis pelanggan, membangun model Retensi Kohort, dan menyusun Matriks 
-Segmentasi RFM (Recency, Frequency, Monetary). Wawasan berbasis data ini akan menjadi landasan untuk kampanye CRM yang terget, mencegah churn pelanggan, dan 
-memaksimalkan Customer Lifetime Value (CLV) secara keseluruhan.
+Anda adalah seorang Data Analyst di tim Customer Retention & Growth Analytics Olist, platform *marketplace* terbesar di Brasil. Head of CRM & Growth melihat bahwa meskipun pembeli baru terus berdatangan, biaya untuk menarik mereka (Customer Acquisition Cost / CAC) semakin mahal. Akibatnya, mengandalkan pembeli baru saja tidak lagi menguntungkan bagi bisnis. Untuk menjaga pendapatan perusahaan tetap sehat dalam jangka panjang, tim Anda ditugaskan untuk menganalisis riwayat transaksi pelanggan, membuat model Retensi Kohort, dan menyusun Segmentasi RFM (Recency, Frequency, Monetary). Wawasan berbasis data ini akan digunakan untuk menjalankan kampanye CRM yang tepat sasaran, mencegah pelanggan pergi (*churn*), dan meningkatkan total nilai penjualan dari setiap pelanggan (Customer Lifetime Value / CLV).
 
 ### Tim
 
@@ -28,7 +23,7 @@ memaksimalkan Customer Lifetime Value (CLV) secara keseluruhan.
 
 <br>
 
-<h3 align="center"> This project still in progress. </h3>
+<h3 align="center"> Proyek ini masih dalam tahap pengerjaan </h3>
 <p align="center">
   <img src="assets/reporting.gif" width="15%" alt="Alt Text">
 </p>
